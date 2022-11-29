@@ -1,1 +1,2 @@
-Welcome to the unblock wiki!
+https://instagram.com
+
