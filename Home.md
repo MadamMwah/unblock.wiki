@@ -2,4 +2,4 @@ websites ::
 [instagram](https://instagram.com)
 [Replit](https://replit.com)
 [Google](https://google.com)
-https://dlg.im
+https://plus.im
