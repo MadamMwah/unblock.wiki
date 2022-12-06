@@ -4,4 +4,7 @@ websites ::
 [Google](https://google.com)
 
 https://emulatorgames.online/games/the-sims
+
 https://mathsspot.com
+
+https://banidesu.mn.co
