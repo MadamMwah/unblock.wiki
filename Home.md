@@ -6,5 +6,6 @@ websites ::
 https://emulatorgames.online/games/the-sims
 
 https://mathsspot.com
+https://now.gg/games.html
 
 https://banidesu.mn.co
